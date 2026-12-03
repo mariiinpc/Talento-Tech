@@ -157,3 +157,24 @@ async function cargarProductos() {
 }
 
 cargarProductos();
+
+
+
+const formulario = document.querySelector(".form");
+
+formulario.addEventListener("submit", function (e) {
+    const nombre = document.getElementById("nombre").value;
+    const email = document.getElementById("email").value;
+    const mensaje = document.getElementById("mensaje").value;
+    const aviso = document.getElementById("mensaje-form");
+
+    if (nombre === "" || email === "" || mensaje === "") {
+        e.preventDefault();
+        aviso.textContent = "Completá todos los campos.";
+    }
+});
+
+
+
+
+

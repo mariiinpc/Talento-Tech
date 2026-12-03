@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Otaku Stickers</title>
+    <meta name="description" content="Stickers de anime de vinilo y mate. Catálogo, reseñas y pedidos personalizados.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,15 +30,15 @@
 
     <main>
         <section class="banner">
-            <h2 class="banner_nombre"> ¡Perzonaliza con el mejor! </h2>
-            <p class="banner_texto"> Vas a encontrar stickers e la mejor calidad </p>
+            <h2 class="banner_nombre"> ¡Perzonalizá con el mejor! </h2>
+            <p class="banner_texto"> Vas a encontrar stickers de la mejor calidad </p>
         </section>
 
         <section class="productos" id="productos">
                 <h2> Stickers destacados </h2>
                 <div class="ejemplo_pr" id="stickers-container">
                     <article class="articulo">
-                        <img src="luffy.jpg" class="foto_sticker"> 
+                        <img src="luffy.jpg" class="foto_sticker" alt="Sticker de Luffy con expresión determinada"> 
                         <h3 class="nombre_foto"> Luffy determinado </h3>
                         <p class="descripcion_foto"> Sticker de vinilo 4x4 cm </p>
                         <span class="precio"> 1.500$</span>
@@ -46,7 +47,7 @@
                     </article>
 
                     <article class="articulo">
-                        <img src="naruto.jpg" class="foto_sticker"> 
+                        <img src="naruto.jpg" class="foto_sticker"  alt="Sticker de Naruto de niño"> 
                         <h3 class="nombre_foto"> Naruto de niño </h3>
                         <p class="descripcion_foto"> Sticker mate 5x5 cm </p>
                         <span class="precio"> 2.500$</span>
@@ -54,7 +55,7 @@
                     </article>
                     
                     <article class="articulo">
-                        <img src="nezuko.png" class="foto_sticker"> 
+                        <img src="nezuko.png" class="foto_sticker" alt="Sticker chibi de Nezuko"> 
                         <h3 class="nombre_foto"> Nezuko chubi </h3>
                         <p class="descripcion_foto"> Sticker mate 5x5 cm </p>
                         <span class="precio"> 2.500$ </span>
@@ -67,7 +68,7 @@
         </section>
 
         <section class="resenias" id="resenias">
-            <h3> Lo que dicen nuestros clientes! </h3>
+            <h2> Lo que dicen nuestros clientes! </h2>
             <div class="resenia_grid">
                 <article class="persona">
                     <p> "Son re tiernos y aguantan un montón el roce continuo con el sticker" </p>
@@ -95,11 +96,11 @@
         <section class="contacto" id="formulario">
             <div class="separar">
                 <div class="contacto_info">
-                    <h3> Consultanos por pedidos perzonalizados!</h3>
+                    <h2> Consultanos por pedidos personalizados!</h2>
                     <p>Dejanos tu mensaje y nos ponemos en contacto para armar tu diseño a medida.</p>
                 </div>
 
-                    <form action="https://formspree.io/f/xnpnewej" method="POST" class="form">
+                    <form action="https://formspree.io/f/xnpnewej" method="POST" class="form" novalidate>
                         <div class="formulario_label">
                             <label for="nombre"> Nombre: </label>
                             <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
@@ -115,6 +116,7 @@
                             <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribí tu consulta..." required></textarea>
                         </div>
 
+                        <p id="mensaje-form"></p>
                         <button type="submit" class="formulario_btn">Enviar Mensaje</button>
                     </form>
 
