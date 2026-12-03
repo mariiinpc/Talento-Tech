@@ -106,8 +106,8 @@ function activarBotones(selector) {
                 precio: Number(boton.getAttribute("data-precio"))
             });
 
-            boton.style.backgroundColor = "green";
-            boton.textContent = "Agregado ✓";
+            boton.style.backgroundColor = "#4a0a1a";
+            boton.textContent = "Agregado";
         });
     });
 }

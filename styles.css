@@ -110,6 +110,10 @@ main{
 
 }
 
+.boton_foto:hover {
+    background-color: #cc0044;
+}
+
 .resenias{
     padding: 3rem 2rem;
     text-align: center;
@@ -146,7 +150,7 @@ main{
 }
 
 .contacto_info {
-    flex: 1; /* Ocupa el 50% del espacio */
+    flex: 1; 
     text-align: left;
 }
 
