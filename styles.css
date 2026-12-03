@@ -67,7 +67,7 @@ main{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 2%;
+    gap: 2rem;
     margin-top: 3%;
 }
 
