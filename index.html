@@ -21,6 +21,7 @@
                 <li> <a href="index.html" class="nav_link"> Inicio </a> </li>
                 <li> <a href="#productos" class="nav_link"> Catálogo </a> </li>
                 <li> <a href="#resenias" class="nav_link"> Reseñas </a></li>
+                <li> <a href="#carrito" class="nav_link"> Carrito </a></li>
                 <li> <a href="#formulario" class="nav_link"> Contacto </a></li>
             </ul>
         </nav>
@@ -34,13 +35,13 @@
 
         <section class="productos" id="productos">
                 <h2> Stickers destacados </h2>
-                <div class="ejemplo_pr">
+                <div class="ejemplo_pr" id="stickers_container">
                     <article class="articulo">
                         <img src="luffy.jpg" class="foto_sticker"> 
                         <h3 class="nombre_foto"> Luffy determinado </h3>
                         <p class="descripcion_foto"> Sticker de vinilo 4x4 cm </p>
                         <span class="precio"> 1.500$</span>
-                        <button class="boton_foto"> <i class="fa-solid fa-cart-shopping"> Agregar</i></button>
+                        <button class="boton_foto  agregar-carrito" data-id="sticker-1" data-nombre="Luffy determinado" data-precio="1500"> <i class="fa-solid fa-cart-shopping"> Agregar </i></button>
                         
                     </article>
 
@@ -49,7 +50,7 @@
                         <h3 class="nombre_foto"> Naruto de niño </h3>
                         <p class="descripcion_foto"> Sticker mate 5x5 cm </p>
                         <span class="precio"> 2.500$</span>
-                        <button class="boton_foto"> <i class="fa-solid fa-cart-shopping"> Agregar </i></button>
+                        <button class="boton_foto agregar-carrito" data-id="sticker-2" data-nombre="Naruto de niño" data-precio="2500"> <i class="fa-solid fa-cart-shopping"> Agregar </i></button>
                     </article>
                     
                     <article class="articulo">
@@ -57,10 +58,12 @@
                         <h3 class="nombre_foto"> Nezuko chubi </h3>
                         <p class="descripcion_foto"> Sticker mate 5x5 cm </p>
                         <span class="precio"> 2.500$ </span>
-                        <button class="boton_foto"> <i class="fa-solid fa-cart-shopping"> Agregar </i></button>
+                        <button class="boton_foto agregar-carrito" data-id="sticker-3" data-nombre="Nezuko chubi" data-precio="2500"> <i class="fa-solid fa-cart-shopping"> Agregar </i></button>
 
                     </article>
                 </div>
+                <h2 class="titulo_seccion">Más productos</h2>
+                <div class="ejemplo_pr" id="productos-container"></div>
         </section>
 
         <section class="resenias" id="resenias">
@@ -79,6 +82,14 @@
                     <h4> - Sol Gomez </h4>
                 </article>
             </div>
+        </section>
+
+
+        <section class="carrito" id="carrito">
+            <h2>Tu carrito (<span id="contador">0</span>)</h2>
+            <ul id="lista-carrito"></ul>
+            <p>Total: $<span id="total">0</span></p>
+            <button id="vaciar-carrito">Vaciar carrito</button>
         </section>
 
         <section class="contacto" id="formulario">
@@ -113,13 +124,13 @@
 
 
 
-
-
     </main>
 
     <footer>
         <p id="footer"> Todos los derechos reservados.</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>

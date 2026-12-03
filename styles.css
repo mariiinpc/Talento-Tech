@@ -71,6 +71,10 @@ main{
     margin-top: 3%;
 }
 
+.titulo_seccion {
+    margin-top: 3rem;
+}
+
 .articulo{
     background-color: #16213e;
     border-radius: 12px;
@@ -221,6 +225,31 @@ main{
     }
 }
 
+.carrito {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: #1a1a2e;
+    border-radius: 10px;
+}
 
+.carrito ul {
+    list-style: none;
+}
+
+.carrito li {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #333;
+}
+
+.carrito button {
+    margin-left: 0.4rem;
+    padding: 0.3rem 0.7rem;
+    background-color: #ff0055;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
 
